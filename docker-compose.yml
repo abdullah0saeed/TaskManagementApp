@@ -1,0 +1,43 @@
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: electropi-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - electropi-network
+
+  backend:
+    build: ./backend
+    container_name: electropi-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGODB_URI=mongodb://mongodb:27017/electropi-task-manager
+      - JWT_SECRET=supersecretkeychangeinproduction
+      - JWT_EXPIRES_IN=7d
+      - NODE_ENV=production
+    depends_on:
+      - mongodb
+    networks:
+      - electropi-network
+
+  frontend:
+    build: ./frontend
+    container_name: electropi-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - electropi-network
+
+volumes:
+  mongo-data:
+
+networks:
+  electropi-network:
+    driver: bridge
