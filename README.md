@@ -177,3 +177,42 @@ To run the backend tests:
 - **None**: All core and optional bonus requirements (TypeScript, Drag & Drop, Pagination, Attachments, Integration Tests, and Docker orchestration) are fully implemented, verified, and compiling successfully.
 
 ---
+
+## 🛠️ Libraries, Online References, and AI Tools Disclosure
+
+### 1. Libraries & Frameworks Used
+
+#### Frontend
+- **React v19**: Core JavaScript library for building the user interface.
+- **Vite v8**: Extremely fast build tool and development server.
+- **Tailwind CSS v4**: Utility-first CSS framework for modern design patterns (including dark-themed glassmorphism layout).
+- **Lucide React**: For scalable vector icons.
+- **Axios**: HTTP client for API requests and response interceptors.
+- **Oxlint**: High-performance JavaScript/TypeScript linter.
+
+#### Backend
+- **Express v4**: Fast, unopinionated minimalist web framework for Node.js.
+- **Mongoose v8**: MongoDB object modeling tool (ODM) for schema validation and querying.
+- **Zod**: TypeScript-first schema declaration and validation library.
+- **Multer**: Middleware for handling `multipart/form-data` uploads (attachments).
+- **jsonwebtoken**: For generating and verifying user session JSON Web Tokens.
+- **bcryptjs**: For secure password hashing.
+- **CORS**: Middleware to enable Cross-Origin Resource Sharing.
+- **dotenv**: Module to load environment variables from a `.env` file.
+
+#### Development & Testing
+- **TypeScript**: Shared static typing across the client and server.
+- **Jest**: Testing framework for JavaScript and TypeScript.
+- **Supertest**: Library for testing Node.js HTTP servers.
+- **ts-node-dev**: Node.js development tool that restarts when files change.
+
+### 2. Online References
+- **[React Documentation](https://react.dev/)**: Used for React 19 patterns and structure.
+- **[Tailwind CSS v4 Docs](https://tailwindcss.com/docs)**: Reference for Tailwind v4 directives and CSS configuration.
+- **[MDN HTML Drag and Drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)**: Reference for implementing native drag-and-drop behavior.
+- **[Mongoose Documentation](https://mongoosejs.com/docs/)**: Guide for defining subdocuments, schemas, and query helpers.
+- **[Docker Documentation](https://docs.docker.com/)**: Reference for multi-container orchestration with Docker Compose.
+
+### 3. AI Tools Used
+- **Antigravity**: Google DeepMind's agentic AI coding assistant, powered by Gemini models, used to scaffold, debug, and optimize application features, write integration tests, and review TypeScript structures.
+
